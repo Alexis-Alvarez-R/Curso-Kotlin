@@ -17,11 +17,16 @@ fun main() {
     nombre = "Alexis";
     edad = 22;
 
+    //Template String
+
     println("Hola mi nombre es: $nombre , mi edad es: $edad y mi superheroe favorito es: $heroe")
 
     /*Variables read-only*/
 
-    var mensaje = "hola";
+    val mensaje = "hola";
+
+    //Concatenacion Normal
+    
     val mensajeCompleto = mensaje + " como estas";
 
     println(mensajeCompleto)

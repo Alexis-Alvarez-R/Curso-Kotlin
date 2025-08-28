@@ -1,21 +1,35 @@
 fun main() {
 
-    //Integers
+    /*Integers
+    * -Long
+    * -Int
+    * -Short
+    * -Byte
+    * */
 
     var numberOne : Int = 15;
     var numberTwo : Int = 20;
 
-    // Floating-point
+    /*Floating-point
+    * -Double
+    * -Float
+    * */
 
     var numberThree : Double = 6.9;
     var numberFour : Double = 4.5;
 
-    //Characters
+    /*Characters
+    * -String
+    * -Char
+    * */
 
     var character : Char = 'H';
     var string : String = "ola Mundo"
 
-    //Booleans
+    /*Booleans
+    * -True
+    * -False
+    * */
 
     var llueve : Boolean = true;
     var nublado : Boolean = true;
@@ -24,6 +38,8 @@ fun main() {
     //Array primitivo
 
     var arrayPares : IntArray = IntArray(5) { it * 2};
+
+    //Operadores Logicos
 
     //OR
 
@@ -53,7 +69,7 @@ fun main() {
 
     //llamadas a funciones
 
-    println(suma(numberOne, numberTwo))
+    println(sumaInt(numberOne, numberTwo))
 
     println(dividir(numberOne, numberTwo))
 
@@ -70,7 +86,7 @@ fun main() {
 
 }
 
-fun suma(num1 : Int, num2 : Int) : Int{
+fun sumaInt(num1 : Int, num2 : Int) : Int{
 
     var result : Int = num1 + num2;
 
@@ -83,8 +99,6 @@ fun sumaDouble (num1 : Double, num2 : Double): Double{
 
     return result
 }
-
-
 
 
 fun dividir(num1 : Int, num2 : Int) : Double{
